@@ -1,8 +1,6 @@
 package com.poiji.util;
-
-import org.junit.Before;
-import org.junit.Test;
-
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
 import static org.hamcrest.core.Is.is;
 import static org.junit.Assert.assertNotNull;
 import static org.hamcrest.MatcherAssert.assertThat;
@@ -11,7 +9,7 @@ public class FilesTest {
 
     private Files files;
 
-    @Before
+    @BeforeEach
     public void setUp() throws Exception {
         files = Files.getInstance();
 

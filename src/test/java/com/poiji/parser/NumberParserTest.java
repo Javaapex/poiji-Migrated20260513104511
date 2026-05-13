@@ -1,7 +1,5 @@
 package com.poiji.parser;
-
-import org.junit.Test;
-
+import org.junit.jupiter.api.Test;
 import com.poiji.option.PoijiOptions;
 import com.poiji.option.PoijiOptions.PoijiOptionsBuilder;
 

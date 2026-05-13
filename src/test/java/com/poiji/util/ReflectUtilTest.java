@@ -3,10 +3,8 @@ package com.poiji.util;
 import com.poiji.annotation.ExcelCellsJoinedByName;
 import com.poiji.exception.PoijiExcelType;
 import com.poiji.exception.PoijiInstantiationException;
-
-import org.junit.BeforeClass;
-import org.junit.Test;
-
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
 import java.lang.reflect.Field;
 import java.lang.reflect.ReflectPermission;
 
@@ -15,7 +13,7 @@ import static org.junit.Assume.assumeTrue;
 
 public class ReflectUtilTest {
 
-    @BeforeClass
+    @BeforeAll
     public static void ensureSecurityManagerPermits() {
         SecurityManager securityManager = System.getSecurityManager();
         boolean permitted = true;

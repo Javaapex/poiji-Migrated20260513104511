@@ -3,8 +3,8 @@ package com.poiji.deserialize;
 import com.poiji.bind.Poiji;
 import com.poiji.deserialize.model.RowModelDouble;
 import com.poiji.option.PoijiOptions;
-import org.junit.BeforeClass;
-import org.junit.Test;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
 import org.junit.runner.RunWith;
 import org.junit.runners.Parameterized;
 
@@ -39,7 +39,7 @@ public class RawValueLocaleTest {
         });
     }
 
-    @BeforeClass
+    @BeforeAll
     public static void setLocaleGermany() {
         Locale.setDefault(Locale.GERMANY);
     }
